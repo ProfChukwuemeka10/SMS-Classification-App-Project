@@ -7,7 +7,7 @@ The project covers the entire data science lifecycle: from Exploratory Data Anal
 ## 🔗 Live Application Links
 
 *   **🚀 Frontend (Streamlit Cloud):** [https://sms-classification-app-project-hnvzkcrpznxzk3aokscyrr.streamlit.app/](https://sms-classification-app-project-hnvzkcrpznxzk3aokscyrr.streamlit.app/)
-*   **⚙️ Backend API (Vercel):** `(https://sms-classification-app-project.vercel.app/)`
+*   **⚙️ Backend API (Vercel):** `[https://sms-classification-app-project.vercel.app/]`
     *   *Note: You can view the FastAPI Swagger documentation by appending `/docs` to the Vercel link.*
 
 ---
