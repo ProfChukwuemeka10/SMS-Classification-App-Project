@@ -8,6 +8,12 @@ from pydantic import BaseModel
 from nltk.corpus import stopwords
 from nltk.stem import WordNetLemmatizer
 
+import os
+import nltk
+
+# Tell NLTK to look in the local backend folder
+nltk.data.path.append(os.path.join(os.path.dirname(__file__), "nltk_data"))
+
 # --- 1. Download NLTK data on startup ---
 try:
     nltk.data.find('corpora/stopwords')
