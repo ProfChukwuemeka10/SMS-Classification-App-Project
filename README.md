@@ -15,7 +15,7 @@ The project covers the entire data science lifecycle: from Exploratory Data Anal
 
 ## 📊 1. Data Exploration and Feature Engineering
 
-The model was trained on a combined dataset (`combined_dataset.csv`) containing over **10,961 messages**. The exploratory data analysis (EDA) revealed the following:
+The model was trained on a dataset containing over **10,961 messages**. The exploratory data analysis (EDA) revealed the following:
 
 *   **Class Imbalance:** The dataset is imbalanced, with **8,555 Ham** messages (78%) and **2,406 Spam** messages (22%). This imbalance was addressed during model training by using `class_weight="balanced"` in the Random Forest classifier.
 *   **Message Characteristics:** We engineered new features to understand message length:
