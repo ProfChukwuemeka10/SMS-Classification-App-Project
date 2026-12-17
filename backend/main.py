@@ -11,6 +11,13 @@ from nltk.stem import WordNetLemmatizer
 import os
 import nltk
 
+import os
+import nltk
+
+_nltk_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "nltk_data")
+if _nltk_dir not in nltk.data.path:
+    nltk.data.path.insert(0, _nltk_dir)
+    
 nltk.data.path.append(os.path.join(os.path.dirname(__file__), "nltk_data"))
 
 # Download NLTK data on startup 
