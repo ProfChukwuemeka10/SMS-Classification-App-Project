@@ -14,7 +14,7 @@ import nltk
 # Tell NLTK to look in the local backend folder
 nltk.data.path.append(os.path.join(os.path.dirname(__file__), "nltk_data"))
 
-# --- 1. Download NLTK data on startup ---
+# Download NLTK data on startup 
 try:
     nltk.data.find('corpora/stopwords')
     nltk.data.find('corpora/wordnet')
@@ -23,7 +23,7 @@ except LookupError:
     nltk.download('wordnet')
     nltk.download('omw-1.4')
 
-# --- 2. Define the TextCleaner ---
+#  Define the TextCleaner 
 class TextCleaner:
     def __init__(self):
         self.lemmatizer = WordNetLemmatizer()
@@ -41,11 +41,10 @@ class TextCleaner:
             if tok not in self.stop_words and len(tok) > 1
         )
 
-# --- 3. FIX THE PICKLE ERROR ---
-# This tells Python "Hey, if the model asks for TextCleaner, it's right here!"
+
 sys.modules['__main__'].TextCleaner = TextCleaner
 
-# --- 4. Load the model ---
+# Load the model
 app = FastAPI(title="SMS Spam Classifier API")
 MODEL_PATH = os.path.join(os.path.dirname(__file__), "sms_rf_pipeline.pkl")
 
@@ -55,7 +54,7 @@ if not os.path.exists(MODEL_PATH):
 with open(MODEL_PATH, "rb") as f:
     model = pickle.load(f)
 
-# --- 5. Define endpoints ---
+# Define endpoints ---
 class MessageRequest(BaseModel):
     text: str
 
