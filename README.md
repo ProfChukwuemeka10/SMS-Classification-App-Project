@@ -74,3 +74,4 @@ SMS-Classification-App-Project/
 ├── SMS_Classification_Model.ipynb # Jupyter Notebook for EDA and Training
 ├── requirements.txt           # Frontend dependencies
 └── README.md                  # Project documentation
+"# SMS-Classification-Project" 
