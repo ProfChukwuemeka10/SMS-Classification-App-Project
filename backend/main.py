@@ -11,7 +11,6 @@ from nltk.stem import WordNetLemmatizer
 import os
 import nltk
 
-# Tell NLTK to look in the local backend folder
 nltk.data.path.append(os.path.join(os.path.dirname(__file__), "nltk_data"))
 
 # Download NLTK data on startup 
