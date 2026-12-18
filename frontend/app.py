@@ -10,7 +10,7 @@ st.set_page_config(
 st.title("📱 SMS Spam Classifier")
 st.write("Enter an SMS message below to determine if it is **Ham** (safe) or **Spam**.")
 
-API_URL = "http://127.0.0.1:8000/"
+API_URL = "https://sms-classification-app-project-xh2b.vercel.app/"
 PREDICT_URL = f"{API_URL.rstrip('/')}/predict"
 
 with st.form("spam_form"):
